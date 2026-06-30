@@ -1,0 +1,10 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Rendszer fájlok
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
